@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>link介護タクシー | 料金について</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        body {
+            /* 明朝体を指定 */
+            font-family: 'Yu Mincho', 'YuMincho', 'Hiragino Mincho ProN', 'Noto Serif JP', serif;
+            background-color: #ffffff;
+            color: #111827;
+        }
+        
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            color: #111827;
+            font-weight: 700;
+            font-size: 1.5rem;
+            padding-left: 0.5rem;
+        }
+        
+        .section-title::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 10%;
+            bottom: 10%;
+            width: 4px;
+            background-color: #374151; /* gray-700 */
+            border-radius: 9999px;
+        }
+
+        /* テーブルの共通スタイル */
+        .custom-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            border: 1px solid #e5e7eb; /* gray-200 */
+            border-radius: 0.5rem;
+            overflow: hidden;
+        }
+        
+        .custom-table th, .custom-table td {
+            padding: 1rem;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        .custom-table tr:last-child th, .custom-table tr:last-child td {
+            border-bottom: none;
+        }
+        
+        .custom-table th {
+            background-color: #f3f4f6; /* gray-100 */
+            color: #111827; /* gray-900 */
+            text-align: left;
+            font-weight: 600;
+            width: 65%;
+        }
+        
+        .custom-table td {
+            background-color: #ffffff;
+            text-align: right;
+            font-weight: 700;
+            color: #111827;
+        }
+
+        .custom-table tr:hover td, .custom-table tr:hover th {
+            background-color: #f9fafb; /* gray-50 */
+            transition: background-color 0.2s ease;
+        }
+        
+        /* スムーススクロール */
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="antialiased selection:bg-gray-200 selection:text-gray-900">
+
+    <header class="bg-white/90 backdrop-blur-sm shadow-sm sticky top-0 z-50 border-b border-gray-100">
+        <div class="max-w-4xl mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-gray-900">
+                link介護タクシー
+            </h1>
+            <a href="#simulator" class="hidden md:inline-block bg-gray-900 hover:bg-gray-800 text-white px-4 py-2 rounded-full font-bold transition-colors text-sm shadow-md">
+                料金シミュレーターへ
+            </a>
+        </div>
+    </header>
+
+    <main class="py-10 px-4 md:px-8 max-w-4xl mx-auto">
+        
+        <div class="text-center mb-12 bg-white p-8 rounded-2xl shadow-sm border border-gray-200 relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-2 bg-gray-800"></div>
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 tracking-wider mb-4">料金について</h2>
+            <p class="text-lg text-gray-700 leading-relaxed max-w-2xl mx-auto">
+                ご利用料金は、基本的に<br class="md:hidden">
+                <span class="text-gray-900 font-bold bg-gray-100 px-2 py-1 rounded border border-gray-200">「タクシー運賃」＋「介助料」＋「オプション料」</span><br class="md:hidden">
+                の合計となります。<br>
+                お見積もりは無料ですので、お気軽にお問い合わせください。
+            </p>
+        </div>
+
+        <section class="mb-12 bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-gray-200">
+            <h3 class="section-title">1. タクシー運賃</h3>
+            
+            <div class="mb-8">
+                <h4 class="text-lg font-bold text-gray-900 mb-3">
+                    距離制運賃 (メーター料金)
+                </h4>
+                <div class="overflow-x-auto">
+                    <table class="custom-table min-w-[500px]">
+                        <tbody>
+                            <tr>
+                                <th>初乗運賃 <span class="text-sm font-normal text-gray-600 ml-1">(最初の1.05kmまで)</span></th>
+                                <td>600円</td>
+                            </tr>
+                            <tr>
+                                <th>加算運賃 <span class="text-sm font-normal text-gray-600 ml-1">(以降272m増毎に)</span></th>
+                                <td>100円</td>
+                            </tr>
+                            <tr>
+                                <th>低速時 <span class="text-sm font-normal text-gray-600 ml-1">(時速10km以下 1分40秒毎)</span></th>
+                                <td>100円</td>
+                            </tr>
+                            <tr>
+                                <th>待ち時間 <span class="text-sm font-normal text-gray-600 ml-1">(1分40秒毎)</span></th>
+                                <td>100円</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold text-gray-900 mb-3">
+                    時間制運賃
+                </h4>
+                <div class="overflow-x-auto">
+                    <table class="custom-table min-w-[500px]">
+                        <tbody>
+                            <tr>
+                                <th>貸切時に適用 <span class="text-sm font-normal text-gray-600 ml-1">(30分毎に)</span></th>
+                                <td>3,900円</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-12 bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-gray-200">
+            <h3 class="section-title">2. 基本介助料</h3>
+            <p class="mb-4 text-gray-700">車両への乗り降りに関する基本的な介助料金です。</p>
+            <div class="overflow-x-auto">
+                <table class="custom-table min-w-[500px]">
+                    <tbody>
+                        <tr>
+                            <th class="text-lg">基本乗降介助料 (片道)</th>
+                            <td class="text-2xl text-gray-900">2,000円</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-gray-600 mt-3">※ガソリン代の高騰により、介助料を変更する場合がございます事をご了承ください。</p>
+        </section>
+
+        <section class="mb-12 bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-gray-200">
+            <h3 class="section-title">3. 介助オプション・機材貸出</h3>
+            
+            <div class="mb-8">
+                <h4 class="text-lg font-bold text-gray-900 mb-3">介助オプション</h4>
+                <div class="overflow-x-auto">
+                    <table class="custom-table min-w-[500px]">
+                        <tbody>
+                            <tr>
+                                <th>室内 / 屋外 / 段差 / 階段等の介助 <span class="text-sm font-normal text-gray-600 ml-1">(1回)</span></th>
+                                <td>500円〜</td>
+                            </tr>
+                            <tr>
+                                <th>階段介助 <span class="text-sm font-normal text-gray-600 ml-1">(2階 / 1回)</span></th>
+                                <td>2,000円〜</td>
+                            </tr>
+                            <tr>
+                                <th>階段介助 <span class="text-sm font-normal text-gray-600 ml-1">(3階 / 1回)</span><br><span class="text-xs font-normal text-gray-500">※3階以上は応相談となります。</span></th>
+                                <td>3,000円〜</td>
+                            </tr>
+                            <tr>
+                                <th>2名以上での介助が必要な場合 <span class="text-sm font-normal text-gray-600 ml-1">(1名につき)</span><br><span class="text-xs font-normal text-gray-500">※応援手配が必要なためお早めにご連絡ください。</span></th>
+                                <td>3,000円〜</td>
+                            </tr>
+                            <tr>
+                                <th>病院・買い物等の付き添い <span class="text-sm font-normal text-gray-600 ml-1">(30分毎)</span></th>
+                                <td>1,500円</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold text-gray-900 mb-3">機材・貸出オプション</h4>
+                <div class="overflow-x-auto">
+                    <table class="custom-table min-w-[500px]">
+                        <tbody>
+                            <tr>
+                                <th>車椅子の車内利用</th>
+                                <td class="text-gray-900">無料</td>
+                            </tr>
+                            <tr>
+                                <th>車椅子の車外貸出 <span class="text-sm font-normal text-gray-600 ml-1">(1回)</span></th>
+                                <td>500円〜</td>
+                            </tr>
+                            <tr>
+                                <th>ティルト式車椅子貸出 <span class="text-sm font-normal text-gray-600 ml-1">(1回)</span></th>
+                                <td>2,000円</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-12 bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-gray-200">
+            <h3 class="section-title">4. 割増・割引</h3>
+            <div class="overflow-x-auto">
+                <table class="custom-table min-w-[500px]">
+                    <tbody>
+                        <tr>
+                            <th>深夜早朝割増 <span class="text-sm font-normal text-gray-600 ml-1">(22時〜翌5時)</span></th>
+                            <td class="text-gray-900">2割増</td>
+                        </tr>
+                        <tr>
+                            <th>冬季割増 <span class="text-sm font-normal text-gray-600 ml-1">(12/10〜翌3/26 ※距離制のみ)</span></th>
+                            <td class="text-gray-900">2割増</td>
+                        </tr>
+                        <tr>
+                            <th>身体/知的障害者割引</th>
+                            <td>1割引</td>
+                        </tr>
+                        <tr>
+                            <th>遠距離割引 <span class="text-sm font-normal text-gray-600 ml-1">(7,000円超過分)</span></th>
+                            <td>1割引</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="mt-4 p-3 bg-gray-50 text-gray-800 border border-gray-200 rounded-lg flex items-start gap-3">
+                <p class="text-sm md:text-base">※自治体福祉タクシー利用券（札幌市・北広島市）がご利用可能です。（※メーター料金のみ適用）</p>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h3 class="section-title">5. 救援事業・生活サポート</h3>
+            
+            <div class="bg-gray-50 rounded-2xl p-6 md:p-8 shadow-sm border border-gray-200">
+                <div class="flex flex-col md:flex-row justify-between items-center border-b border-gray-200 pb-5 mb-5 bg-white p-4 rounded-xl shadow-sm border border-gray-100">
+                    <h4 class="text-xl font-bold text-gray-900 mb-2 md:mb-0">基本料金 <span class="text-base font-normal text-gray-600">(30分毎)</span></h4>
+                    <span class="text-3xl font-black text-gray-900 tracking-tight">2,000<span class="text-xl">円</span></span>
+                </div>
+                
+                <div class="text-sm md:text-base text-gray-700 mb-6 space-y-2">
+                    <p>※物品、資材などの購入代金は実費となります。（購入代金をお預かりしてからの出発となります）</p>
+                    <p>※救援事業のみをご利用の場合は、別途「交通費」がプラスされます。</p>
+                </div>
+                
+                <h5 class="font-bold text-gray-900 mb-4 inline-block border-b-2 border-gray-400 pb-1">【ご依頼例】</h5>
+                <ul class="grid md:grid-cols-2 gap-4 text-base text-gray-800 list-none">
+                    <li class="bg-white px-4 py-3 rounded-lg shadow-sm border border-gray-100">生活品・食料品などの買い物代行</li>
+                    <li class="bg-white px-4 py-3 rounded-lg shadow-sm border border-gray-100">診療予約や薬の受け取り代行</li>
+                    <li class="bg-white px-4 py-3 rounded-lg shadow-sm border border-gray-100">玄関前の除雪、電球交換、家具移動</li>
+                    <li class="bg-white px-4 py-3 rounded-lg shadow-sm border border-gray-100">JR・航空券予約、宝くじ購入など</li>
+                    <li class="bg-white px-4 py-3 rounded-lg shadow-sm border border-gray-100">施設移動、退院時の荷物搬送</li>
+                    <li class="bg-white px-4 py-3 rounded-lg shadow-sm border border-gray-100">遺品整理、家財整理</li>
+                    <li class="bg-white px-4 py-3 rounded-lg shadow-sm border border-gray-100">公共料金の支払い、話し相手など</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="simulator" class="mb-10 bg-gray-100 text-gray-800 p-6 md:p-10 rounded-3xl shadow-sm border border-gray-300 relative overflow-hidden">
+            <div class="relative z-10">
+                <h3 class="text-2xl md:text-3xl font-black mb-2 flex items-center gap-3 text-gray-900">
+                    かんたん料金シミュレーター
+                </h3>
+                <p class="text-gray-600 mb-8 text-sm font-medium">※あくまで概算料金です。実際の料金は交通状況等により変動します。</p>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- 入力フォーム -->
+                    <div class="space-y-6">
+                        <!-- 距離 -->
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-200">
+                            <label class="block text-sm font-bold mb-2 text-gray-800">予想移動距離 (片道 km)</label>
+                            <div class="flex items-center">
+                                <input type="number" id="sim-distance" min="0" step="0.1" value="5" class="w-full bg-gray-50 border-2 border-gray-200 rounded-lg py-2 px-4 text-gray-900 font-bold focus:outline-none focus:border-gray-500 focus:ring-2 focus:ring-gray-200 transition-all text-lg">
+                                <span class="ml-3 font-bold text-gray-900">km</span>
+                            </div>
+                        </div>
+
+                        <!-- 時間 -->
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-200">
+                            <label class="block text-sm font-bold mb-2 text-gray-800">付き添い・待機時間 (分)</label>
+                            <div class="flex items-center">
+                                <input type="number" id="sim-wait" min="0" step="10" value="0" class="w-full bg-gray-50 border-2 border-gray-200 rounded-lg py-2 px-4 text-gray-900 font-bold focus:outline-none focus:border-gray-500 focus:ring-2 focus:ring-gray-200 transition-all text-lg">
+                                <span class="ml-3 font-bold text-gray-900">分</span>
+                            </div>
+                        </div>
+
+                        <!-- オプション -->
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-200">
+                            <label class="block text-sm font-bold mb-3 text-gray-800">必要な介助・オプション</label>
+                            <div class="space-y-3">
+                                <label class="flex items-center cursor-pointer p-2 hover:bg-gray-50 rounded-lg transition-colors">
+                                    <input type="checkbox" id="sim-base-assist" checked disabled class="form-checkbox h-6 w-6 text-gray-800 rounded focus:ring-gray-500 bg-gray-200 border-gray-300">
+                                    <span class="ml-3 font-bold text-gray-700">基本乗降介助料 <span class="text-xs text-gray-500 font-normal">(必須・2,000円)</span></span>
+                                </label>
+                                <label class="flex items-center cursor-pointer p-2 hover:bg-gray-50 rounded-lg transition-colors">
+                                    <input type="checkbox" id="sim-stair-assist" value="2000" class="form-checkbox h-6 w-6 text-gray-800 rounded border-gray-300 focus:ring-gray-500">
+                                    <span class="ml-3 font-bold text-gray-700">階段介助 <span class="text-xs text-gray-500 font-normal">(約2,000円〜)</span></span>
+                                </label>
+                                <label class="flex items-center cursor-pointer p-2 hover:bg-gray-50 rounded-lg transition-colors">
+                                    <input type="checkbox" id="sim-wheelchair" value="500" class="form-checkbox h-6 w-6 text-gray-800 rounded border-gray-300 focus:ring-gray-500">
+                                    <span class="ml-3 font-bold text-gray-700">車椅子貸出(車外) <span class="text-xs text-gray-500 font-normal">(500円)</span></span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- 割引・割増 -->
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-200">
+                            <label class="block text-sm font-bold mb-3 text-gray-800">割引・割増</label>
+                            <div class="flex flex-wrap gap-4">
+                                <label class="flex items-center cursor-pointer p-2 hover:bg-gray-50 rounded-lg transition-colors">
+                                    <input type="checkbox" id="sim-disabled" class="form-checkbox h-6 w-6 text-gray-800 rounded border-gray-300 focus:ring-gray-500">
+                                    <span class="ml-2 font-bold text-gray-700">障害者割引 <span class="text-xs font-normal text-gray-500">(1割引)</span></span>
+                                </label>
+                                <label class="flex items-center cursor-pointer p-2 hover:bg-gray-50 rounded-lg transition-colors">
+                                    <input type="checkbox" id="sim-night" class="form-checkbox h-6 w-6 text-gray-800 rounded border-gray-300 focus:ring-gray-500">
+                                    <span class="ml-2 font-bold text-gray-700">深夜/冬季割増 <span class="text-xs font-normal text-gray-500">(2割増)</span></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 計算結果 -->
+                    <div class="flex flex-col justify-center bg-white rounded-2xl p-6 border-4 border-gray-800 shadow-xl relative overflow-hidden">
+                        <!-- 装飾要素 -->
+                        <div class="absolute -top-6 -right-6 w-24 h-24 bg-gray-100 rounded-full mix-blend-multiply filter blur-xl opacity-70"></div>
+                        <div class="absolute -bottom-6 -left-6 w-24 h-24 bg-gray-200 rounded-full mix-blend-multiply filter blur-xl opacity-70"></div>
+
+                        <div class="text-center mb-6 relative z-10">
+                            <span class="inline-block bg-gray-800 text-white text-sm font-black px-4 py-1 rounded-full mb-3">概算合計金額</span>
+                            <div class="text-5xl md:text-6xl font-black text-gray-900 drop-shadow-sm" id="sim-total">0<span class="text-2xl text-gray-600 ml-1">円</span></div>
+                        </div>
+                        
+                        <div class="space-y-4 text-sm text-gray-700 border-t-2 border-dashed border-gray-300 pt-6 font-bold relative z-10">
+                            <div class="flex justify-between items-center bg-gray-50 p-2 rounded">
+                                <span>予想タクシー運賃</span>
+                                <span id="sim-res-taxi" class="text-lg">0円</span>
+                            </div>
+                            <div class="flex justify-between items-center bg-gray-50 p-2 rounded">
+                                <span>基本介助料</span>
+                                <span class="text-lg">2,000円</span>
+                            </div>
+                            <div class="flex justify-between items-center bg-gray-50 p-2 rounded">
+                                <span>オプション/待機等</span>
+                                <span id="sim-res-options" class="text-lg">0円</span>
+                            </div>
+                        </div>
+                        
+                        <button onclick="calculateFare()" class="mt-8 w-full bg-gray-900 hover:bg-gray-800 text-white font-black py-4 px-4 rounded-xl transition-all transform hover:-translate-y-1 hover:shadow-lg shadow-gray-500/40 text-lg relative z-10">
+                            再計算する
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // 料金計算ロジック
+        function calculateFare() {
+            // 入力値の取得
+            const distance = parseFloat(document.getElementById('sim-distance').value) || 0;
+            const waitMinutes = parseInt(document.getElementById('sim-wait').value) || 0;
+            
+            const isStairAssist = document.getElementById('sim-stair-assist').checked;
+            const isWheelchair = document.getElementById('sim-wheelchair').checked;
+            
+            const isDisabled = document.getElementById('sim-disabled').checked;
+            const isNight = document.getElementById('sim-night').checked;
+
+            // 1. タクシー運賃計算 (概算)
+            let taxiFare = 0;
+            if (distance > 0) {
+                taxiFare = 600; // 初乗り 1.05kmまで
+                if (distance > 1.05) {
+                    // 272m(0.272km)ごとに100円
+                    const extraDist = distance - 1.05;
+                    const ticks = Math.ceil(extraDist / 0.272);
+                    taxiFare += ticks * 100;
+                }
+            }
+
+            // 割増・割引 (運賃に対して適用される想定)
+            if (isNight) {
+                taxiFare = Math.floor(taxiFare * 1.2);
+            }
+            if (isDisabled) {
+                taxiFare = Math.floor(taxiFare * 0.9);
+            }
+            
+            // 遠距離割引 (7000円超過分が1割引)
+            if (taxiFare > 7000) {
+                const discountAmount = Math.floor((taxiFare - 7000) * 0.1);
+                taxiFare -= discountAmount;
+            }
+
+            // 2. 基本介助料
+            const baseAssistFare = 2000;
+
+            // 3. オプション・時間計算
+            let optionFare = 0;
+            
+            // 待ち時間・付き添い (病院付き添いなど: 30分毎1500円として計算)
+            if (waitMinutes > 0) {
+                const waitUnits = Math.ceil(waitMinutes / 30);
+                optionFare += waitUnits * 1500;
+            }
+
+            if (isStairAssist) optionFare += 2000;
+            if (isWheelchair) optionFare += 500;
+
+            // 合計
+            const total = taxiFare + baseAssistFare + optionFare;
+
+            // DOM更新
+            document.getElementById('sim-total').innerHTML = `${total.toLocaleString()}<span class="text-2xl text-gray-600 ml-1">円</span>`;
+            document.getElementById('sim-res-taxi').innerText = `${taxiFare.toLocaleString()}円`;
+            document.getElementById('sim-res-options').innerText = `${optionFare.toLocaleString()}円`;
+        }
+
+        // 初期表示時に計算を実行
+        window.onload = calculateFare;
+        
+        // 入力値が変わるたびに自動計算
+        const inputs = document.querySelectorAll('#simulator input');
+        inputs.forEach(input => {
+            input.addEventListener('change', calculateFare);
+            input.addEventListener('input', calculateFare);
+        });
+    </script>
+</body>
+</html>
